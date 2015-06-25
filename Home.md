@@ -1,1 +1,1 @@
-Welcome to the agreementmaker.github.io wiki!
+Welcome to the AgreementMaker wiki!
